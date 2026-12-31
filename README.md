@@ -2,7 +2,7 @@
 
 An Angular coursework project by Andres Macias. Enter a loan amount, interest rate, and term to calculate monthly payments and total interest. The interface is a navy and glacier financial workbench, with a parameter rail, payment summary, and a remaining-principal chart. About and Contact routes explain the project and link to the portfolio/source.
 
-[Live demo](https://grimsyntaxcloud.github.io/loan-app/) · [Portfolio case study](https://grimsyntaxcloud.github.io/projects/loan-calculator/)
+[Live demo](https://andresmacias-dev.github.io/loan-app/) · [Portfolio case study](https://andresmacias-dev.github.io/projects/loan-calculator/)
 
 The calculation runs entirely in the browser. It uses a fixed-rate amortization formula, with a separate zero-interest case. Values are educational estimates, not offers; no financial data is stored or transmitted.
 
